@@ -1,0 +1,9 @@
+streamlit
+langchain-groq
+langchain-community
+langchain-core
+wikipedia
+arxiv
+duckduckgo-search
+langchain-classic
+ddgs
